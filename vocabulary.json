@@ -1,0 +1,26 @@
+[
+    {
+        "german": "der Apfel",
+        "english": "apple",
+        "arabic": "تفاحة",
+        "level": "A1"
+    },
+    {
+        "german": "die Erfahrung",
+        "english": "experience",
+        "arabic": "خبرة",
+        "level": "A2"
+    },
+    {
+        "german": "die Herausforderung",
+        "english": "challenge",
+        "arabic": "تحدٍ",
+        "level": "B1"
+    },
+    {
+        "german": "die Verantwortung",
+        "english": "responsibility",
+        "arabic": "مسؤولية",
+        "level": "B2"
+    }
+]
